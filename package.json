@@ -1,0 +1,9 @@
+{
+  "name": "biskvit-mvp",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Бисквит. Конструктор торта и личный кабинет",
+  "type": "module",
+  "engines": { "node": ">=24.0.0" },
+  "scripts": { "start": "node server.js", "test": "node --test tests/api.test.js" }
+}

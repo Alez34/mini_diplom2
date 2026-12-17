@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="ru">
+<head>
+ <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+ <title>Бисквит — конструктор торта</title>
+ <link rel="icon" href="/logo.svg"><link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header><div class="wrap bar">
+ <a class="brand" href="#builder"><img src="/logo.svg" width="41" height="41" alt="">Бисквит</a>
+ <nav><a href="#builder" id="navBuilder">Конструктор</a><a href="#collection" id="navCakes">Мои торты</a></nav>
+ <button class="account" id="account"></button>
+</div></header>
+<main class="wrap" id="main"></main>
+<dialog id="dialog" aria-labelledby="dialog-title"></dialog>
+<div id="toast" role="status" hidden></div>
+<noscript>Для работы конструктора включите JavaScript в браузере.</noscript>
+<script type="module" src="/app.js"></script>
+</body></html>
